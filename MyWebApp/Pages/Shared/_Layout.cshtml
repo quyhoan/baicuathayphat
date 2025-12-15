@@ -1,0 +1,283 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - MyWebApp</title>
+     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/MyWebApp.styles.css" asp-append-version="true" />
+</head>
+<body>
+<nav class="navbar navbar-inverse">
+  <div class="container-fluid">
+    <div class="navbar-header">
+      <a class="navbar-brand" href="#">Webhinhmeme</a>
+    </div>
+    <ul class="nav navbar-nav">
+      <li class="active"><a href="#">trang chu</a></li>
+      <li><a href="#">diễn đàn</a></li>
+      <li><a href="#">đăng nhập</a></li>
+      <li><a href="#">đăng ký</a></li>
+    </ul>
+     <p>Search icon: <span class="glyphicon glyphicon-search"></span></p>
+  <p>Search icon on a button:
+    <button type="button" class="btn btn-default">
+      <span class="glyphicon glyphicon-search"></span> Search
+    </button>
+  </div>
+</nav>
+
+
+    <div class="jumbotron text-center">
+  <h1>Web bán hình meme Blue Archive</h1>
+  <p>giới thiệu</p> 
+</div>
+  
+
+<div class="container"> 
+  <div id="myCarousel" class="carousel slide" data-ride="carousel">
+    <!-- Indicators -->
+    <ol class="carousel-indicators">
+      <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+      <li data-target="#myCarousel" data-slide-to="1"></li>
+      <li data-target="#myCarousel" data-slide-to="2"></li>
+    </ol>
+
+    <!-- Wrapper for slides -->
+    <div class="carousel-inner">
+      <div class="item active">
+        <img src="~/hinh/hinh1.jfif" alt="Los Angeles" style="width:100%;">
+      </div>
+
+      <div class="item">
+        <img src="~/hinh/hinh2.jfif" alt="Chicago" style="width:100%;">
+      </div>
+    
+      <div class="item">
+        <img src="~/hinh/hinh3.jfif" alt="New york" style="width:100%;">
+      </div>
+    </div>
+
+    <!-- Left and right controls -->
+    <a class="left carousel-control" href="#myCarousel" data-slide="prev">
+      <span class="glyphicon glyphicon-chevron-left"></span>
+      <span class="sr-only">Previous</span>
+    </a>
+    <a class="right carousel-control" href="#myCarousel" data-slide="next">
+      <span class="glyphicon glyphicon-chevron-right"></span>
+      <span class="sr-only">Next</span>
+    </a>
+  </div>
+</div>
+
+
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Bán Hàng Đơn Giản</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+        }
+        h1, h2 {
+            color: #333;
+        }
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+        .product {
+            border: 1px solid #ddd;
+            padding: 15px;
+            background-color: white;
+            width: 200px;
+            text-align: center;
+        }
+        .product button {
+            background-color: #28a745;
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+        }
+        .product button:hover {
+            background-color: #218838;
+        }
+        .cart {
+            border: 1px solid #ddd;
+            padding: 20px;
+            background-color: white;
+        }
+        .cart ul {
+            list-style: none;
+            padding: 0;
+        }
+        .cart li {
+            margin-bottom: 10px;
+        }
+        .cart button {
+            background-color: #dc3545;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            cursor: pointer;
+            margin-left: 10px;
+        }
+        .cart button:hover {
+            background-color: #c82333;
+        }
+        #checkout {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        #checkout:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <h1>cửa hàng hình meme</h1>
+    
+    <div class="products">
+        <div class="product">
+            <h3>hình rio</h3>
+            <p>Giá: <span class="price">15K</span> VND</p>
+            <img src="~/hinh/rio.jfif" class="img-rounded" alt="Cinque Terre" width="150" height="200">
+            <button class="add-to-cart" data-name="hình rio" data-price="15k">Mua</button>
+        </div>
+        <div class="product">
+            <h3>hình momoi</h3>
+            <p>Giá: <span class="price">30k</span> VND</p>
+            <img src="~/hinh/momoi.jfif" class="img-rounded" alt="Cinque Terre" width="150" height="200">
+            <button class="add-to-cart" data-name="hinh momoi" data-price="30k">Mua</button>
+        </div>
+        <div class="product">
+            <h3>hình hoshilo</h3>
+            <p>Giá: <span class="price">50k</span> VND</p>
+            <img src="~/hinh/hoshilo.jfif" class="img-rounded" alt="Cinque Terre" width="150" height="200">
+            <button class="add-to-cart" data-name="hinh hoshilo" data-price="50k">Mua</button>
+        </div>
+        <div class="product">
+            <h3>hình arisu</h3>
+            <p>Giá: <span class="price">80k</span> VND</p>
+            <img src="~/hinh/arisu.jfif" class="img-rounded" alt="Cinque Terre" width="150" height="200">
+            <button class="add-to-cart" data-name="hinh arisu" data-price="80k">Mua</button>
+        </div>
+        <div class="product">
+            <h3>hình hasumi</h3>
+            <p>Giá: <span class="price">25k</span> VND</p>
+            <img src="~/hinh/hasumi.jfif" class="img-rounded" alt="Cinque Terre" width="150" height="200">
+            <button class="add-to-cart" data-name="hasumi" data-price="25k">Mua</button>
+        </div>
+        <div class="product">
+            <h3>hình kykyou</h3>
+            <p>Giá: <span class="price">500k</span> VND</p>
+            <img src="~/hinh/kykyou.jfif" class="img-rounded" alt="Cinque Terre" width="150" height="200">
+            <button class="add-to-cart" data-name="hinh kykyou" data-price="500k">Mua</button>
+        </div>
+    </div>
+    
+    <div class="cart">
+        <h2>Giỏ Hàng</h2>
+        <ul id="cart-items"></ul>
+        <p>Tổng tiền: <span id="total">0</span> VND</p>
+        <button id="checkout">Thanh Toán</button>
+    </div>
+
+    <script>
+        let cart = [];
+        const cartItems = document.getElementById('cart-items');
+        const totalElement = document.getElementById('total');
+        const checkoutButton = document.getElementById('checkout');
+
+        // Hàm cập nhật giỏ hàng
+        function updateCart() {
+            cartItems.innerHTML = '';
+            let total = 0;
+            cart.forEach((item, index) => {
+                const li = document.createElement('li');
+                li.textContent = `${item.name} - ${item.price} VND`;
+                const removeButton = document.createElement('button');
+                removeButton.textContent = 'Xóa';
+                removeButton.onclick = () => {
+                    cart.splice(index, 1);
+                    updateCart();
+                };
+                li.appendChild(removeButton);
+                cartItems.appendChild(li);
+                total += parseInt(item.price);
+            });
+            totalElement.textContent = total;
+        }
+
+        // Thêm sự kiện cho các nút "Mua"
+        document.querySelectorAll('.add-to-cart').forEach(button => {
+            button.addEventListener('click', () => {
+                const name = button.getAttribute('data-name');
+                const price = button.getAttribute('data-price');
+                cart.push({ name, price });
+                updateCart();
+            });
+        });
+
+        // Sự kiện cho nút thanh toán
+        checkoutButton.addEventListener('click', () => {
+            if (cart.length === 0) {
+                alert('Giỏ hàng trống! Hãy thêm sản phẩm trước.');
+            } else {
+                alert(`Thanh toán thành công! Tổng tiền: ${totalElement.textContent} VND`);
+                cart = [];
+                updateCart();
+            }
+        });
+    </script>
+</body>
+</html>
+
+
+<div class="container">
+  <ul class="pagination">
+    <li><a href="#">1</a></li>
+    <li class="active"><a href="#">2</a></li>
+    <li><a href="#">3</a></li>
+    <li><a href="#">4</a></li>
+    <li><a href="#">5</a></li>
+  </ul>
+</div>
+
+</div>
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+
+
+    <footer class="border-top footer text-muted">
+        <div class="container">
+            &copy; 2025 - MyWebApp - <a asp-area="" asp-page="/Privacy">Privacy</a>
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
